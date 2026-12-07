@@ -99,6 +99,53 @@ export function renderProjects(container, projects) {
 }
 
 /* ------------------------------------------------------------------ *
+ * Veille technologique
+ * ------------------------------------------------------------------ */
+
+export function veilleCard(article) {
+  const card = document.createElement("article");
+  card.className = "veille-card";
+  card.dataset.tags = (article.tags || []).join("|");
+
+  card.innerHTML = `
+    <p class="veille-meta mono">
+      <span class="veille-source">${esc(article.source || "")}</span>
+      <span aria-hidden="true">·</span>
+      <time datetime="${esc(article.date)}">${esc(formatDate(article.date))}</time>
+    </p>
+    <h3 class="veille-title">
+      <a href="${esc(article.url)}" target="_blank" rel="noopener">
+        ${esc(pick(article.title))}
+        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+      </a>
+    </h3>
+    <p class="veille-summary">${esc(pick(article.summary))}</p>
+    <ul class="tag-list">${tagListHtml(article.tags)}</ul>
+    <a class="veille-read" href="${esc(article.url)}" target="_blank" rel="noopener">
+      ${esc(t("veille.read"))}
+      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+    </a>
+  `;
+
+  return card;
+}
+
+export function renderVeille(container, articles) {
+  if (!container) return;
+  container.replaceChildren();
+
+  if (!articles.length) {
+    const empty = document.createElement("p");
+    empty.className = "empty-state";
+    empty.textContent = t("veille.empty");
+    container.append(empty);
+    return;
+  }
+
+  articles.forEach((article) => container.append(veilleCard(article)));
+}
+
+/* ------------------------------------------------------------------ *
  * Certifications
  * ------------------------------------------------------------------ */
 
