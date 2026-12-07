@@ -104,7 +104,12 @@ function applyDocumentMeta() {
   document.title = t(titleKey);
 
   const description = document.querySelector('meta[name="description"]');
-  if (description) description.setAttribute("content", t("meta.description"));
+  if (description) {
+    // Chaque page peut définir sa propre description ; l'accueil utilise
+    // la clé par défaut.
+    const descriptionKey = document.body.dataset.descriptionKey || "meta.description";
+    description.setAttribute("content", t(descriptionKey));
+  }
 
   document.documentElement.lang = currentLang;
 }

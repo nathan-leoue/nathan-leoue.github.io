@@ -24,11 +24,17 @@ export const TRANSLATIONS = {
     "meta.description":
       "Portfolio de Nathan Leoue, étudiant en BTS SIO en Île-de-France : développement web, systèmes Linux et cybersécurité.",
     "meta.titleProjects": "Projets — Nathan Leoue",
+    "meta.descriptionProjects":
+      "Tous les projets de Nathan Leoue : home lab, IA locale, développement web et outils système.",
+    "meta.titleVeille": "Veille — Nathan Leoue",
+    "meta.descriptionVeille":
+      "Veille technologique de Nathan Leoue sur la cybersécurité dans l'environnement Linux : articles, analyses et ressources suivis au fil de l'année.",
 
     // --- Navigation ---
     "nav.about": "À propos",
     "nav.skills": "Compétences",
     "nav.projects": "Projets",
+    "nav.veille": "Veille",
     "nav.certs": "Certifications",
     "nav.contact": "Contact",
     "nav.cv": "CV",
@@ -86,6 +92,19 @@ export const TRANSLATIONS = {
     "projects.close": "Fermer",
     "projects.stack": "Technologies",
 
+    // --- Veille ---
+    "veille.title": "Veille",
+    "veille.homeIntro": "Ma veille de l'année : la cybersécurité dans l'environnement Linux.",
+    "veille.pageIntro":
+      "Je suis la cybersécurité dans l'environnement Linux toute l'année : failles, malwares, durcissement et retours d'expérience. Chaque article est résumé ici et renvoie vers sa source.",
+    "veille.seeAll": "Toute la veille",
+    "veille.filterAll": "Tout",
+    "veille.filterLabel": "Filtrer par thème",
+    "veille.empty": "Aucun article ne correspond à ce filtre.",
+    "veille.countOne": "1 article",
+    "veille.countMany": "{n} articles",
+    "veille.read": "Lire l'article",
+
     // --- Certifications ---
     "certs.title": "Certifications",
     "certs.intro": "Les certifications que j'ai passées ou que je prépare.",
@@ -123,6 +142,8 @@ export const TRANSLATIONS = {
     "tag.Local AI": "IA locale",
     "tag.Cybersecurity": "Cybersécurité",
     "tag.Networking": "Réseau",
+    "tag.Hardening": "Durcissement",
+    "tag.Vulnerability": "Vulnérabilité",
 
     // --- Accessibilité ---
     "a11y.skip": "Aller au contenu",
@@ -137,10 +158,16 @@ export const TRANSLATIONS = {
     "meta.description":
       "Portfolio of Nathan Leoue, BTS SIO student near Paris: web development, Linux systems and cybersecurity.",
     "meta.titleProjects": "Projects — Nathan Leoue",
+    "meta.descriptionProjects":
+      "All of Nathan Leoue's projects: home lab, local AI, web development and system tools.",
+    "meta.titleVeille": "Tech watch — Nathan Leoue",
+    "meta.descriptionVeille":
+      "Nathan Leoue's tech watch on cybersecurity in Linux environments: articles, analyses and resources followed throughout the year.",
 
     "nav.about": "About",
     "nav.skills": "Skills",
     "nav.projects": "Projects",
+    "nav.veille": "Tech watch",
     "nav.certs": "Certifications",
     "nav.contact": "Contact",
     "nav.cv": "Resume",
@@ -193,6 +220,18 @@ export const TRANSLATIONS = {
     "projects.close": "Close",
     "projects.stack": "Built with",
 
+    "veille.title": "Tech watch",
+    "veille.homeIntro": "My year-long watch: cybersecurity in Linux environments.",
+    "veille.pageIntro":
+      "I follow cybersecurity in Linux environments all year round: vulnerabilities, malware, hardening and field reports. Each article is summarised here and links back to its source.",
+    "veille.seeAll": "All articles",
+    "veille.filterAll": "All",
+    "veille.filterLabel": "Filter by topic",
+    "veille.empty": "No article matches this filter.",
+    "veille.countOne": "1 article",
+    "veille.countMany": "{n} articles",
+    "veille.read": "Read article",
+
     "certs.title": "Certifications",
     "certs.intro": "Certifications I've earned or I'm currently preparing.",
     "certs.empty": "No certification to show yet.",
@@ -223,6 +262,8 @@ export const TRANSLATIONS = {
     "tag.Local AI": "Local AI",
     "tag.Cybersecurity": "Cybersecurity",
     "tag.Networking": "Networking",
+    "tag.Hardening": "Hardening",
+    "tag.Vulnerability": "Vulnerability",
     "a11y.skip": "Skip to content",
     "a11y.langGroup": "Choose a language",
     "a11y.nav": "Main navigation",
