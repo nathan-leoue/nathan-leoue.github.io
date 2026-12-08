@@ -1,7 +1,8 @@
 /**
  * Liste des articles de veille technologique.
  *
- * Sujet suivi toute l'année : la cybersécurité dans l'environnement Linux.
+ * Sujet suivi sur les deux années du BTS SIO : la cybersécurité dans
+ * l'environnement Linux.
  * Les articles sont triés automatiquement du plus récent au plus ancien
  * (voir js/cards.js -> sortByDate), donc l'ordre dans ce tableau n'a
  * aucune importance.
@@ -14,10 +15,9 @@
  *   source  (obligatoire) site ou organisme qui publie l'article
  *   date    (obligatoire) "AAAA-MM", utilisée pour le tri et l'affichage
  *   url     (obligatoire) lien vers l'article original
- *   tags    (optionnel)   tableau de thèmes — sert aussi aux filtres
  *
  * Pour ajouter un article, il suffit d'ajouter un objet à ce tableau :
- * la carte, les filtres et le compteur se mettent à jour tout seuls.
+ * la carte et le compteur se mettent à jour tout seuls.
  * Le titre et l'image ne sont pas récupérés depuis l'URL : on écrit le
  * titre à la main dans la langue voulue, c'est plus fiable et ça évite
  * d'afficher un titre tronqué ou dans la mauvaise langue.
@@ -36,7 +36,6 @@ export const VEILLE = [
     source: "TuxCare",
     date: "2026-04",
     url: "https://tuxcare.com/blog/linux-malware/",
-    tags: ["Linux", "Malware", "Cybersecurity"],
   },
   {
     id: "sshstalker-botnet",
@@ -51,7 +50,6 @@ export const VEILLE = [
     source: "Security Affairs",
     date: "2026-02",
     url: "https://securityaffairs.com/187833/malware/sshstalker-botnet-targets-linux-servers-with-legacy-exploits-and-ssh-scanning.html",
-    tags: ["Linux", "SSH", "Botnet", "Cybersecurity"],
   },
   {
     id: "sudo-cve-2025-32463",
@@ -66,7 +64,6 @@ export const VEILLE = [
     source: "Sudo Project",
     date: "2025-07",
     url: "https://www.sudo.ws/security/advisories/chroot_bug/",
-    tags: ["Linux", "Vulnerability", "Cybersecurity"],
   },
   {
     id: "anssi-bp-028",
@@ -81,6 +78,5 @@ export const VEILLE = [
     source: "ANSSI",
     date: "2022-10",
     url: "https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-relatives-un-systeme-gnulinux",
-    tags: ["Linux", "Hardening", "Cybersecurity"],
   },
 ];

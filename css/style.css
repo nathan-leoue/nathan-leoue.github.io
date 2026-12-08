@@ -806,7 +806,12 @@ button { font: inherit; color: inherit; }
     max-width: 68ch;
 }
 
-.veille-card .tag-list { margin-top: 0.15rem; }
+/* Compteur de la page Veille, à la place de la barre de filtres des projets. */
+.list-count {
+    margin-top: 2.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--outline-weak);
+}
 
 .veille-read {
     color: var(--primary);

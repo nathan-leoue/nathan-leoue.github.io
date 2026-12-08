@@ -105,7 +105,6 @@ export function renderProjects(container, projects) {
 export function veilleCard(article) {
   const card = document.createElement("article");
   card.className = "veille-card";
-  card.dataset.tags = (article.tags || []).join("|");
 
   card.innerHTML = `
     <p class="veille-meta mono">
@@ -120,7 +119,6 @@ export function veilleCard(article) {
       </a>
     </h3>
     <p class="veille-summary">${esc(pick(article.summary))}</p>
-    <ul class="tag-list">${tagListHtml(article.tags)}</ul>
     <a class="veille-read" href="${esc(article.url)}" target="_blank" rel="noopener">
       ${esc(t("veille.read"))}
       <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>

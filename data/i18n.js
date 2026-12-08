@@ -28,7 +28,7 @@ export const TRANSLATIONS = {
       "Tous les projets de Nathan Leoue : home lab, IA locale, développement web et outils système.",
     "meta.titleVeille": "Veille — Nathan Leoue",
     "meta.descriptionVeille":
-      "Veille technologique de Nathan Leoue sur la cybersécurité dans l'environnement Linux : articles, analyses et ressources suivis au fil de l'année.",
+      "Veille technologique de Nathan Leoue sur la cybersécurité dans l'environnement Linux, suivie sur les deux années de son BTS SIO : articles, analyses et ressources.",
 
     // --- Navigation ---
     "nav.about": "À propos",
@@ -94,13 +94,11 @@ export const TRANSLATIONS = {
 
     // --- Veille ---
     "veille.title": "Veille",
-    "veille.homeIntro": "Ma veille de l'année : la cybersécurité dans l'environnement Linux.",
+    "veille.homeIntro": "Ma veille sur deux ans : la cybersécurité dans l'environnement Linux.",
     "veille.pageIntro":
-      "Je suis la cybersécurité dans l'environnement Linux toute l'année : failles, malwares, durcissement et retours d'expérience. Chaque article est résumé ici et renvoie vers sa source.",
+      "Tout au long de mes deux années de BTS SIO, je suis la cybersécurité dans l'environnement Linux : failles, malwares, durcissement et retours d'expérience. Chaque article est résumé ici et renvoie vers sa source.",
     "veille.seeAll": "Toute la veille",
-    "veille.filterAll": "Tout",
-    "veille.filterLabel": "Filtrer par thème",
-    "veille.empty": "Aucun article ne correspond à ce filtre.",
+    "veille.empty": "Aucun article à afficher pour le moment.",
     "veille.countOne": "1 article",
     "veille.countMany": "{n} articles",
     "veille.read": "Lire l'article",
@@ -142,8 +140,7 @@ export const TRANSLATIONS = {
     "tag.Local AI": "IA locale",
     "tag.Cybersecurity": "Cybersécurité",
     "tag.Networking": "Réseau",
-    "tag.Hardening": "Durcissement",
-    "tag.Vulnerability": "Vulnérabilité",
+
 
     // --- Accessibilité ---
     "a11y.skip": "Aller au contenu",
@@ -162,7 +159,7 @@ export const TRANSLATIONS = {
       "All of Nathan Leoue's projects: home lab, local AI, web development and system tools.",
     "meta.titleVeille": "Tech watch — Nathan Leoue",
     "meta.descriptionVeille":
-      "Nathan Leoue's tech watch on cybersecurity in Linux environments: articles, analyses and resources followed throughout the year.",
+      "Nathan Leoue's tech watch on cybersecurity in Linux environments, followed over his two-year BTS SIO: articles, analyses and resources.",
 
     "nav.about": "About",
     "nav.skills": "Skills",
@@ -221,13 +218,11 @@ export const TRANSLATIONS = {
     "projects.stack": "Built with",
 
     "veille.title": "Tech watch",
-    "veille.homeIntro": "My year-long watch: cybersecurity in Linux environments.",
+    "veille.homeIntro": "Two years of tech watch: cybersecurity in Linux environments.",
     "veille.pageIntro":
-      "I follow cybersecurity in Linux environments all year round: vulnerabilities, malware, hardening and field reports. Each article is summarised here and links back to its source.",
+      "Throughout my two years of BTS SIO, I follow cybersecurity in Linux environments: vulnerabilities, malware, hardening and field reports. Each article is summarised here and links back to its source.",
     "veille.seeAll": "All articles",
-    "veille.filterAll": "All",
-    "veille.filterLabel": "Filter by topic",
-    "veille.empty": "No article matches this filter.",
+    "veille.empty": "No article to show yet.",
     "veille.countOne": "1 article",
     "veille.countMany": "{n} articles",
     "veille.read": "Read article",
@@ -262,8 +257,7 @@ export const TRANSLATIONS = {
     "tag.Local AI": "Local AI",
     "tag.Cybersecurity": "Cybersecurity",
     "tag.Networking": "Networking",
-    "tag.Hardening": "Hardening",
-    "tag.Vulnerability": "Vulnerability",
+
     "a11y.skip": "Skip to content",
     "a11y.langGroup": "Choose a language",
     "a11y.nav": "Main navigation",
