@@ -52,7 +52,7 @@ export const PROJECTS = [
     },
     tags: ["Python", "Local AI"],
     date: "2026-03",
-    url: "../404.html",
+    url: "https://github.com/nathan-leoue/mei-bot-discord",
     image: "assets/projects/mei.jpg",
   },
   {
