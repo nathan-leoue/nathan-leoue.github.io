@@ -137,9 +137,9 @@ export const TRANSLATIONS = {
     // différemment en français et en anglais. Sinon (Python, Linux, Git…)
     // le nom brut du tag est affiché tel quel.
     "tag.Self-hosting": "Auto-hébergement",
-    "tag.Local AI": "IA locale",
     "tag.Cybersecurity": "Cybersécurité",
-    "tag.Networking": "Réseau",
+    "tag.AI": "IA",
+    "tag.Network": "Réseau",
 
 
     // --- Accessibilité ---
@@ -254,9 +254,9 @@ export const TRANSLATIONS = {
 
     // --- Libellés de technologies ---------------------------------------
     "tag.Self-hosting": "Self-hosting",
-    "tag.Local AI": "Local AI",
     "tag.Cybersecurity": "Cybersecurity",
-    "tag.Networking": "Networking",
+    "tag.AI": "AI",
+    "tag.Network": "Network",
 
     "a11y.skip": "Skip to content",
     "a11y.langGroup": "Choose a language",
