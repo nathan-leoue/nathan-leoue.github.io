@@ -62,7 +62,7 @@ export const TRANSLATIONS = {
     // --- À propos ---
     "about.title": "À propos",
     "about.p1":
-      "Passionné d'informatique depuis l'enfance, j'ai commencé par démonter des PC et bidouiller des configs bien avant d'en faire mes études. Aujourd'hui je suis en BTS SIO en Île-de-France, en recherche d'alternance.",
+      "Passionné d'informatique depuis l'enfance, j'ai commencé par désassembler des PC et bidouiller des configs bien avant d'en faire mes études. Aujourd'hui je suis en BTS SIO en Île-de-France, en recherche d'alternance.",
     "about.p2":
       "Au quotidien je travaille sous Linux, dans un environnement que je configure entièrement à la main : gestionnaire de fenêtres, éditeur, terminal, thème. Ça ne sert pas qu'à faire joli, c'est un boost de productivité et c'est comme ça que j'apprends. Je préfère passer trois heures à comprendre pourquoi quelque chose casse plutôt que de coller une solution trouvée en ligne.",
 

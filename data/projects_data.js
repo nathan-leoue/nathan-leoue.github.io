@@ -20,8 +20,8 @@ export const PROJECTS = [
   {
     id: "home-lab",
     title: {
-      fr: "Home lab — NAS sur un netbook recyclé",
-      en: "Home lab — NAS on a recycled netbook",
+      fr: "Home lab — NAS sur un ancien laptop",
+      en: "Home lab — NAS on a old laptop",
     },
     description: {
       fr: "Serveur auto-hébergé monté sur un vieux Samsung NC10 : Debian 12, Pi-hole, Syncthing et accès SSH.",
